@@ -1,9 +1,7 @@
 # Projeto de Estrutura de Dados — Fila de Atendimento de Clínica de Estética
 
-**Aluno(s):** [Nome do Aluno]
+**Aluna: Amanda Oliveira Souza
 **Disciplina:** Estrutura de Dados
-**Tema:** Sistema de controle de fila de atendimento de uma clínica de estética
-**Etapas cobertas:** N1 + N2
 
 ## Descrição
 
