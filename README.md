@@ -1,6 +1,6 @@
 # Projeto de Estrutura de Dados — Fila de Atendimento de Clínica de Estética
 
-**Aluna: Amanda Oliveira Souza
+**Aluna:** Amanda Oliveira Souza
 
 **Disciplina:** Estrutura de Dados
 
